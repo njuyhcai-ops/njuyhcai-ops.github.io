@@ -217,25 +217,20 @@ a:hover {
 }
 
 .profile h1 {
-  margin: 0;
+  margin: 0 0 10px;
   padding: 0;
   border: 0;
   color: var(--ink);
   font-size: 40px;
   font-weight: 500;
-  line-height: 1.25;
-  letter-spacing: 0.16em;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
 }
 
 .profile-text p {
   margin: 0 0 3px;
   line-height: 1.6;
-}
-
-.profile-text .name-en {
-  margin: 2px 0 11px;
-  font-size: 23px;
-  line-height: 1.4;
+  text-wrap: balance;
 }
 
 .profile-text .profile-contact {
@@ -268,7 +263,8 @@ h2 {
 
 p {
   margin: 0 0 12px;
-  text-align: justify;
+  text-align: left;
+  text-wrap: pretty;
 }
 
 strong {
@@ -309,8 +305,11 @@ li::marker {
 }
 
 .entry-role {
-  display: inline-block;
+  display: block;
+  margin-top: 1px;
+  font-size: 16px;
   font-weight: 400;
+  line-height: 1.55;
 }
 
 .entry .meta {
@@ -319,6 +318,7 @@ li::marker {
   font-size: 14px;
   line-height: 1.6;
   text-align: left;
+  text-wrap: balance;
 }
 
 .entry p:last-child {
@@ -369,6 +369,10 @@ ul.dated-list {
 @media (max-width: 880px) {
   .menu-toggle {
     display: inline-flex;
+  }
+
+  .brand {
+    font-size: 22px;
   }
 
   .sidebar {
@@ -457,11 +461,6 @@ ul.dated-list {
 
   .profile-text p {
     text-align: center;
-  }
-
-  .profile-text .name-en {
-    font-size: 21px;
-    margin-bottom: 8px;
   }
 
   .profile-contact a {

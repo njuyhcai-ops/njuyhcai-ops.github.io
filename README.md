@@ -1,34 +1,34 @@
-# 蔡易航 · 个人主页
+# Yihang Cai · Personal Homepage
 
-南京大学计算机学院 2024 级计算机金融实验班本科生蔡易航的个人主页。
+Personal homepage of Yihang Cai, an undergraduate in the Computer Science and Finance Experimental Class at the School of Computing, Nanjing University.
 
-在线访问：<https://njuyhcai-ops.github.io/>
+Live at: <https://njuyhcai-ops.github.io/>
 
-## 页面内容
+## Sections
 
-- **About**：个人简介与联系方式
-- **Research Interests**：多智能体、具身智能、脑机接口与 EEG 基础模型
-- **Selected Projects**：脑机接口辅助机械臂、EEG 基础模型泛化架构
-- **Awards & Honors**：全国一等奖、NeurIPS EEG Challenge Workshop、腾讯奖学金
-- **Experience**：实习与创业经历
-- **Activities & Service**：学生工作、志愿服务、体育与交流经历
-- **Contact**：邮箱与 GitHub
+- **About**: Introduction and contact details
+- **Research Interests**: Multi-agent systems, embodied intelligence, brain–computer interfaces, and EEG foundation models
+- **Selected Projects**: BCI-assisted robotic arm, generalizable EEG foundation model architecture
+- **Awards & Honors**: National first prizes, NeurIPS EEG Challenge Workshop, and the Tencent Scholarship
+- **Experience**: Internships and entrepreneurship
+- **Activities & Service**: Student leadership, sports, and exchange experiences
+- **Contact**: Email and GitHub
 
-## 设计
+## Design
 
-页面采用极简学术主页风格：深色顶栏、浅灰侧边导航、白色正文与蓝色链接。使用系统字体，无第三方运行时依赖；支持桌面端与移动端布局。
+The site uses a minimalist academic homepage style: a dark top bar, light-gray side navigation, a white content area, and blue links. It uses system fonts with no third-party runtime dependencies and supports both desktop and mobile layouts.
 
-## 本地预览
+## Local preview
 
-在项目根目录启动任意静态文件服务器：
+Start any static file server in the project root:
 
 ```powershell
 python -m http.server 8000
 ```
 
-然后打开 <http://localhost:8000/>。
+Then open <http://localhost:8000/>.
 
-## 目录结构
+## Structure
 
 ```text
 .
@@ -42,4 +42,4 @@ python -m http.server 8000
     └── img/
 ```
 
-主页内容与个人照片归本人所有。
+The homepage content and portrait belong to the site owner.
